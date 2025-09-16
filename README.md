@@ -128,7 +128,7 @@ export default tseslint.config([
 - [Documentación de React](https://react.dev/)
 - [Documentación de TypeScript](https://www.typescriptlang.org/)
 - [Documentación de Tailwind CSS](https://tailwindcss.com/)
-- [Guía del proyecto](guia-react-typescript-tailwind-vite.md)
+- [Guía del proyecto](GUIA-REACT-TYPESCRIPT-TAILWIND-VITE.md)
 
 ---
 
